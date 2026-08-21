@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dashboard | Digital Library</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/dashboard.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="dashboard">
+    <div data-shell="header"></div>
+    <main class="container">
+      <div class="dashboard-top">
+        <div>
+          <p class="eyebrow">Member dashboard</p>
+          <h1 id="welcome-title">Good to see you.</h1>
+          <p class="muted">A quick view of your reading desk.</p>
+        </div>
+        <a class="btn btn-primary" href="catalogue.html">Browse catalogue</a>
+      </div>
+      <section class="grid grid-4" id="member-stats">
+        <div class="card stat-card">
+          <span class="stat-label">Books borrowed</span>
+          <div class="stat-value" id="borrowed-count">-</div>
+        </div>
+        <div class="card stat-card">
+          <span class="stat-label">Active reservations</span>
+          <div class="stat-value" id="reservation-count">-</div>
+        </div>
+        <div class="card stat-card">
+          <span class="stat-label">Pending fines</span>
+          <div class="stat-value" id="fine-total">-</div>
+        </div>
+        <div class="card stat-card">
+          <span class="stat-label">Available books</span>
+          <div class="stat-value" id="available-count">-</div>
+        </div>
+      </section>
+      <section class="card section-card">
+        <p class="eyebrow">Your next step</p>
+        <h2>Keep the reading moving</h2>
+        <p class="muted">
+          Check your due dates, renew your queue, or look through the latest
+          catalogue.
+        </p>
+        <div class="quick-actions">
+          <a class="btn btn-secondary" href="my-books.html">View my books</a
+          ><a class="btn btn-quiet" href="my-reservations.html"
+            >View reservations</a
+          ><a class="btn btn-quiet" href="contact.html">Ask the library</a>
+        </div>
+      </section>
+    </main>
+    <div class="toast-stack"></div>
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/user-dashboard.js"></script>
+  </body>
+</html>

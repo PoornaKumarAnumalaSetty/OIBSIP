@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Create account | Digital Library</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/auth.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <main class="auth-page">
+      <section class="auth-shell">
+        <aside class="auth-intro">
+          <div>
+            <a class="brand" href="index.html"
+              ><span class="brand-mark">DL</span> DIGITAL LIBRARY</a
+            >
+            <p class="eyebrow" style="margin-top: 56px">A place to begin</p>
+            <h1>Make room for another story.</h1>
+            <p>
+              Create a member account and keep your reading life in one place.
+            </p>
+          </div>
+          <small>New accounts are created as members</small>
+        </aside>
+        <section class="auth-form">
+          <div class="form-card">
+            <p class="eyebrow">New member</p>
+            <h2>Create your account</h2>
+            <div id="form-message"></div>
+            <form id="register-form" novalidate>
+              <div class="field">
+                <label for="name">Full name</label
+                ><input
+                  id="name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="email">Email</label
+                ><input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="password">Password</label
+                ><input
+                  id="password"
+                  name="password"
+                  type="password"
+                  autocomplete="new-password"
+                  minlength="8"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="confirm-password">Confirm password</label
+                ><input
+                  id="confirm-password"
+                  name="confirm-password"
+                  type="password"
+                  autocomplete="new-password"
+                  required
+                />
+              </div>
+              <button class="btn btn-primary" type="submit" style="width: 100%">
+                Create account
+              </button>
+            </form>
+            <p class="auth-footer">
+              Already a member? <a href="login.html">Log in</a>
+            </p>
+          </div>
+        </section>
+      </section>
+    </main>
+    <div class="toast-stack"></div>
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>

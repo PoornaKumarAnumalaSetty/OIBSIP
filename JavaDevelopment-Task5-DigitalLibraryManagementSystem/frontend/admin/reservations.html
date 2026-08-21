@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Reservations | Digital Library</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body data-page="reservations" data-admin="true">
+    <div data-shell="header"></div>
+    <div class="sidebar-layout">
+      <aside class="sidebar" data-shell="sidebar"></aside>
+      <main class="dashboard-main">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">Waiting lists</p>
+            <h1>Reservations</h1>
+            <p class="muted">Follow the FIFO queue for unavailable titles.</p>
+          </div>
+        </div>
+        <section class="card table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Student</th>
+                <th>Book</th>
+                <th>Reservation date</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="admin-reservations-body">
+              <tr>
+                <td colspan="5" class="loading">Loading reservations...</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+    <div class="toast-stack"></div>
+    <script src="../js/api.js"></script>
+    <script src="../js/ui.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/admin/reservations.js"></script>
+  </body>
+</html>

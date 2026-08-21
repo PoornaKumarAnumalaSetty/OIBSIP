@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Manage Books | Digital Library</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body data-page="books" data-admin="true">
+    <div data-shell="header"></div>
+    <div class="sidebar-layout">
+      <aside class="sidebar" data-shell="sidebar"></aside>
+      <main class="dashboard-main">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">Catalogue operations</p>
+            <h1>Manage books</h1>
+            <p class="muted">
+              Keep titles, quantities, and availability accurate.
+            </p>
+          </div>
+          <button class="btn btn-primary" id="add-book">+ Add new book</button>
+        </div>
+        <section class="card table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Author</th>
+                <th>ISBN</th>
+                <th>Category</th>
+                <th>Quantity</th>
+                <th>Available</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="admin-books-body">
+              <tr>
+                <td colspan="8" class="loading">Loading books...</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+    <div id="modal-root"></div>
+    <div class="toast-stack"></div>
+    <script src="../js/api.js"></script>
+    <script src="../js/ui.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/admin/books.js"></script>
+  </body>
+</html>

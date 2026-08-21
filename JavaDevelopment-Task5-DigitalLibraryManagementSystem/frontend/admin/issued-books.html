@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Issued Books | Digital Library</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body data-page="issued" data-admin="true">
+    <div data-shell="header"></div>
+    <div class="sidebar-layout">
+      <aside class="sidebar" data-shell="sidebar"></aside>
+      <main class="dashboard-main">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">Circulation</p>
+            <h1>Issued books</h1>
+            <p class="muted">Monitor active loans, due dates, and returns.</p>
+          </div>
+        </div>
+        <section class="card table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Student</th>
+                <th>Book</th>
+                <th>Issue date</th>
+                <th>Due date</th>
+                <th>Return date</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="issued-body">
+              <tr>
+                <td colspan="6" class="loading">Loading issues...</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+    <div class="toast-stack"></div>
+    <script src="../js/api.js"></script>
+    <script src="../js/ui.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/admin/issued-books.js"></script>
+  </body>
+</html>

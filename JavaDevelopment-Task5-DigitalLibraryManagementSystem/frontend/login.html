@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Login | Digital Library</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/auth.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <main class="auth-page">
+      <section class="auth-shell">
+        <aside class="auth-intro">
+          <div>
+            <a class="brand" href="index.html"
+              ><span class="brand-mark">DL</span> DIGITAL LIBRARY</a
+            >
+            <p class="eyebrow" style="margin-top: 56px">Your reading desk</p>
+            <h1>Welcome back.</h1>
+            <p>
+              Pick up where you left off, check a due date, or find something
+              new.
+            </p>
+          </div>
+          <small>Secure access for library members</small>
+        </aside>
+        <section class="auth-form">
+          <div class="form-card">
+            <p class="eyebrow">Member access</p>
+            <h2>Log in to your library</h2>
+            <div id="form-message"></div>
+            <form id="login-form" novalidate>
+              <div class="field">
+                <label for="email">Email</label
+                ><input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="password">Password</label
+                ><input
+                  id="password"
+                  name="password"
+                  type="password"
+                  autocomplete="current-password"
+                  required
+                /><label class="password-row"
+                  ><input id="show-password" type="checkbox" /> Show
+                  password</label
+                >
+              </div>
+              <button class="btn btn-primary" type="submit" style="width: 100%">
+                Login
+              </button>
+            </form>
+            <p class="auth-footer">
+              Don't have an account? <a href="register.html">Create account</a>
+            </p>
+            <p class="auth-footer"><a href="index.html">Back to home</a></p>
+          </div>
+        </section>
+      </section>
+    </main>
+    <div class="toast-stack"></div>
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>

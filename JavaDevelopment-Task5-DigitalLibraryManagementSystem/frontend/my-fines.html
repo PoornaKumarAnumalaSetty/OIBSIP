@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Fines | Digital Library</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="fines">
+    <div data-shell="header"></div>
+    <main class="container">
+      <div class="page-heading">
+        <div>
+          <p class="eyebrow">Account standing</p>
+          <h1>My fines</h1>
+          <p class="muted">A transparent record of overdue charges.</p>
+        </div>
+      </div>
+      <section class="card table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Fine ID</th>
+              <th>Book</th>
+              <th>Days overdue</th>
+              <th>Amount</th>
+              <th>Status</th>
+              <th>Created</th>
+              <th>Paid date</th>
+            </tr>
+          </thead>
+          <tbody id="fines-body">
+            <tr>
+              <td colspan="7" class="loading">Loading fines...</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+    <div class="toast-stack"></div>
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/fines.js"></script>
+  </body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Catalogue | Digital Library</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/catalogue.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="catalogue">
+    <div data-shell="header"></div>
+    <main class="container">
+      <section class="catalogue-hero">
+        <p class="eyebrow">The collection</p>
+        <div class="page-heading">
+          <div>
+            <h1>Book catalogue</h1>
+            <p class="muted">
+              Find a title by author, subject, or a half-remembered phrase.
+            </p>
+          </div>
+          <span class="book-count" id="book-count"></span>
+        </div>
+      </section>
+      <div class="toolbar">
+        <div class="search-field">
+          <span class="search-icon">⌕</span
+          ><input
+            id="book-search"
+            type="search"
+            placeholder="Search by title or author..."
+            aria-label="Search books by title or author"
+          /><button class="btn btn-secondary" id="search-books" type="button">
+            Search</button
+          ><button class="btn btn-quiet" id="clear-search" type="button">
+            Clear
+          </button>
+        </div>
+        <select id="category-filter" aria-label="Filter books by category">
+          <option value="">All categories</option>
+          <option>Java</option>
+          <option>Programming</option>
+          <option>Database</option>
+          <option>Web Development</option>
+          <option>Artificial Intelligence</option>
+          <option>Data Structures</option>
+          <option>Computer Science</option>
+        </select>
+      </div>
+      <section id="book-grid" class="book-grid" aria-live="polite"></section>
+    </main>
+    <div id="modal-root"></div>
+    <div class="toast-stack"></div>
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/catalogue.js"></script>
+  </body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Admin Dashboard | Digital Library</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/dashboard.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body data-page="dashboard" data-admin="true">
+    <div data-shell="header"></div>
+    <div class="sidebar-layout">
+      <aside class="sidebar" data-shell="sidebar"></aside>
+      <main class="dashboard-main">
+        <div class="dashboard-top">
+          <div>
+            <p class="eyebrow">Operations overview</p>
+            <h1>Admin dashboard</h1>
+            <p class="muted">A clear view of the library at work.</p>
+          </div>
+          <a class="btn btn-primary" href="books.html">Add or edit books</a>
+        </div>
+        <section class="grid grid-3" id="admin-stats">
+          <div class="card stat-card">
+            <span class="stat-label">Total books</span>
+            <div class="stat-value" id="total-books">-</div>
+          </div>
+          <div class="card stat-card">
+            <span class="stat-label">Registered members</span>
+            <div class="stat-value" id="total-users">-</div>
+          </div>
+          <div class="card stat-card">
+            <span class="stat-label">Currently issued</span>
+            <div class="stat-value" id="total-issued">-</div>
+          </div>
+          <div class="card stat-card">
+            <span class="stat-label">Pending fines</span>
+            <div class="stat-value" id="pending-fines">-</div>
+          </div>
+          <div class="card stat-card">
+            <span class="stat-label">Active reservations</span>
+            <div class="stat-value" id="active-reservations">-</div>
+          </div>
+          <div class="card stat-card">
+            <span class="stat-label">Unread messages</span>
+            <div class="stat-value" id="unread-messages">-</div>
+          </div>
+        </section>
+        <section class="card section-card">
+          <p class="eyebrow">Quick actions</p>
+          <div class="quick-actions">
+            <a class="btn btn-secondary" href="books.html">Add book</a
+            ><a class="btn btn-quiet" href="users.html">View members</a
+            ><a class="btn btn-quiet" href="issued-books.html">View issues</a
+            ><a class="btn btn-quiet" href="fines.html">View fines</a>
+          </div>
+        </section>
+      </main>
+    </div>
+    <div class="toast-stack"></div>
+    <script src="../js/api.js"></script>
+    <script src="../js/ui.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/admin/dashboard.js"></script>
+  </body>
+</html>

@@ -1,0 +1,59 @@
+/* ============================================================
+   Catalogue Page
+   Modern book browsing experience
+   ============================================================ */
+
+.catalogue-hero {
+  padding: 40px 0 24px;
+}
+
+.catalogue-hero h1 {
+  margin-bottom: 4px;
+}
+
+.book-detail-list {
+  display: grid;
+  gap: 0;
+  margin: 20px 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.book-detail-list div {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--line-light);
+}
+
+.book-detail-list div:last-child {
+  border-bottom: 0;
+}
+
+.book-detail-list div:nth-child(even) {
+  background: var(--paper);
+}
+
+.book-detail-list span:first-child,
+.book-detail-list strong:first-child {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.book-detail-list span:last-child,
+.book-detail-list strong:last-child {
+  text-align: right;
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--ink);
+}
+
+.book-count {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
